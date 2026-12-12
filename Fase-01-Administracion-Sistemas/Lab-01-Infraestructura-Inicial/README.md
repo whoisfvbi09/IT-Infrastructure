@@ -35,7 +35,21 @@ utilizado los siguientes comandos de PowerShell:
 
 ## Evidencias
 
-Pendiente de incorporar capturas.
+### 1. Entorno de virtualización
+
+Máquinas virtuales creadas en VirtualBox para simular
+la infraestructura informática de NovaTech.
+
+![Máquinas virtuales](evidencias/01-maquinas-virtuales.png)
+
+### 2. Configuración de red
+
+El controlador de dominio está conectado a una red NAT
+denominada NovaTech, que permitirá la comunicación
+entre las máquinas virtuales del laboratorio.
+
+![Configuración de red](evidencias/02-adaptador-red.png)
+
 
 ## Resultados
 
