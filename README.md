@@ -65,7 +65,7 @@ El objetivo es aplicar conocimientos de administración de sistemas, soporte té
 | Laboratorio | Descripción | Estado |
 |---|---|---|
 | [Lab 01](Fase-01-Administracion-Sistemas/Lab-01-Infraestructura-Inicial) | Infraestructura inicial | Documentado |
-| [Lab 02](Fase-01-Administracion-Sistemas/Lab-02-Gestion-Active-Directory) | Gestión de unidades organizativas, usuarios y grupos | Documentado (evidencias pendientes) |
+| [Lab 02](Fase-01-Administracion-Sistemas/Lab-02-Gestion-Active-Directory) | Gestión de unidades organizativas, usuarios y grupos | Documentado |
 | Lab 03 | Configuración y unión del equipo cliente al dominio | Pendiente |
 
 ## Estado del proyecto

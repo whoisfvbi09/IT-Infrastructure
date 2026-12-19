@@ -78,6 +78,8 @@ Mediante el comando Add-ADGroupMember se asignaron los usuarios a sus respectivo
 
 ![Miembros de los grupos](evidencias/04-miembros-grupos.png)
 
+![Miembros de los grupos (continuación)](evidencias/04.1-miembros-grupos.png)
+
 ## 5. Resolución de incidencias
 
 Durante la creación automatizada de usuarios se detectó una incidencia relacionada con la política de complejidad de contraseñas del dominio.
