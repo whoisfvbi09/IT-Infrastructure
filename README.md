@@ -1,10 +1,11 @@
+
 # NovaTech | IT Infrastructure & Cybersecurity Lab
 
 ## Descripción del proyecto
 
-NovaTech es un proyecto personal que simula la infraestructura informática de una empresa ficticia mediante un entorno virtualizado en VirtualBox.
+NovaTech es un proyecto personal que simula la infraestructura informática de una empresa ficticia mediante un entorno virtualizado en Oracle VirtualBox.
 
-El objetivo es poner en práctica conocimientos de administración de sistemas, soporte técnico y ciberseguridad, reproduciendo situaciones habituales de un entorno empresarial.
+El objetivo es aplicar conocimientos de administración de sistemas, soporte técnico y ciberseguridad, reproduciendo situaciones habituales de un entorno empresarial.
 
 ## Objetivos
 
@@ -12,7 +13,7 @@ El objetivo es poner en práctica conocimientos de administración de sistemas, 
 - Gestionar usuarios, equipos y políticas de seguridad.
 - Simular y resolver incidencias de soporte técnico.
 - Implementar herramientas de monitorización y seguridad.
-- Documentar las configuraciones y procedimientos realizados.
+- Documentar configuraciones, procedimientos y resolución de incidencias.
 
 ## Infraestructura del laboratorio
 
@@ -23,7 +24,8 @@ El objetivo es poner en práctica conocimientos de administración de sistemas, 
 | Servidor Linux | Ubuntu Server | Servidor Linux | Por verificar |
 
 - Red: 192.168.10.0/24
-- Dominio: ad.novatech.example
+- Red NAT: NovaTech
+- Dominio: novatech.test
 - Plataforma de virtualización: Oracle VirtualBox
 
 ## Fases del proyecto
@@ -34,9 +36,10 @@ El objetivo es poner en práctica conocimientos de administración de sistemas, 
 - [x] Configuración de IP estática.
 - [x] Instalación de Active Directory y DNS.
 - [x] Creación del dominio corporativo.
+- [x] Verificación de la resolución DNS interna.
 - [ ] Gestión de unidades organizativas, usuarios y grupos.
 - [ ] Configuración de políticas GPO.
-- [ ] Instalación y unión de equipos al dominio.
+- [ ] Unión de equipos al dominio.
 - [ ] Gestión de recursos compartidos y permisos.
 
 ### Fase 2 - Soporte técnico y Helpdesk
@@ -57,17 +60,21 @@ El objetivo es poner en práctica conocimientos de administración de sistemas, 
 - [ ] Detección de mecanismos de persistencia.
 - [ ] Respuesta a incidentes de seguridad.
 
+## Laboratorios
+
+| Laboratorio | Descripción | Estado |
+|---|---|---|
+| [Lab 01](Fase-01-Administracion-Sistemas/Lab-01-Infraestructura-Inicial) | Infraestructura inicial | Documentado |
+| Lab 02 | Gestión de unidades organizativas, usuarios y grupos | Pendiente |
+
 ## Estado del proyecto
 
 Actualmente en desarrollo.
 
+El controlador de dominio NOVADC-01 está configurado con Active Directory y DNS. Se han verificado las zonas DNS y los recursos compartidos SYSVOL y NETLOGON.
+
+Quedan pendientes algunas comprobaciones de diagnóstico y la incorporación de los equipos cliente al dominio.
+
 ## Sobre mí
 
-Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR), actualmente cursando un máster de FP en Ciberseguridad y con experiencia en soporte técnico a usuarios durante mis prácticas en la Universidad Pontificia Comillas.
-
-
-
-
-
-
-
+Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR), actualmente cursando un Curso de Especialización en Ciberseguridad y con experiencia en soporte técnico a usuarios durante mis prácticas en la Universidad Pontificia Comillas.
