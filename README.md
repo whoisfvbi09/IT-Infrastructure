@@ -37,7 +37,7 @@ El objetivo es aplicar conocimientos de administración de sistemas, soporte té
 - [x] Instalación de Active Directory y DNS.
 - [x] Creación del dominio corporativo.
 - [x] Verificación de la resolución DNS interna.
-- [ ] Gestión de unidades organizativas, usuarios y grupos.
+- [x] Gestión de unidades organizativas, usuarios y grupos.
 - [ ] Configuración de políticas GPO.
 - [ ] Unión de equipos al dominio.
 - [ ] Gestión de recursos compartidos y permisos.
@@ -65,13 +65,14 @@ El objetivo es aplicar conocimientos de administración de sistemas, soporte té
 | Laboratorio | Descripción | Estado |
 |---|---|---|
 | [Lab 01](Fase-01-Administracion-Sistemas/Lab-01-Infraestructura-Inicial) | Infraestructura inicial | Documentado |
-| Lab 02 | Gestión de unidades organizativas, usuarios y grupos | Pendiente |
+| [Lab 02](Fase-01-Administracion-Sistemas/Lab-02-Gestion-Active-Directory) | Gestión de unidades organizativas, usuarios y grupos | Documentado (evidencias pendientes) |
+| Lab 03 | Configuración y unión del equipo cliente al dominio | Pendiente |
 
 ## Estado del proyecto
 
 Actualmente en desarrollo.
 
-El controlador de dominio NOVADC-01 está configurado con Active Directory y DNS. Se han verificado las zonas DNS y los recursos compartidos SYSVOL y NETLOGON.
+El controlador de dominio NOVADC-01 está configurado con Active Directory y DNS. Se han verificado las zonas DNS y los recursos compartidos SYSVOL y NETLOGON. Se han configurado cinco departamentos, diez usuarios y cinco grupos de seguridad.
 
 Quedan pendientes algunas comprobaciones de diagnóstico y la incorporación de los equipos cliente al dominio.
 
