@@ -20,7 +20,7 @@ El objetivo es aplicar conocimientos de administración de sistemas, soporte té
 | Equipo | Sistema operativo | Función | Dirección IP |
 |---|---|---|---|
 | NOVADC-01 | Windows Server 2022 | AD DS y DNS | 192.168.10.10 |
-| NOVA-PC01 | Windows 10 Pro | Equipo de usuario | Pendiente |
+| NOVA-PC01 | Windows 10 Pro | Equipo de usuario unido al dominio | 192.168.10.6 (DHCP, última IP observada) |
 | Servidor Linux | Ubuntu Server | Servidor Linux | Por verificar |
 
 - Red: 192.168.10.0/24
@@ -39,7 +39,7 @@ El objetivo es aplicar conocimientos de administración de sistemas, soporte té
 - [x] Verificación de la resolución DNS interna.
 - [x] Gestión de unidades organizativas, usuarios y grupos.
 - [ ] Configuración de políticas GPO.
-- [ ] Unión de equipos al dominio.
+- [x] Unión de equipos al dominio.
 - [ ] Gestión de recursos compartidos y permisos.
 
 ### Fase 2 - Soporte técnico y Helpdesk
@@ -66,7 +66,7 @@ El objetivo es aplicar conocimientos de administración de sistemas, soporte té
 |---|---|---|
 | [Lab 01](Fase-01-Administracion-Sistemas/Lab-01-Infraestructura-Inicial) | Infraestructura inicial | Documentado |
 | [Lab 02](Fase-01-Administracion-Sistemas/Lab-02-Gestion-Active-Directory) | Gestión de unidades organizativas, usuarios y grupos | Documentado |
-| Lab 03 | Configuración y unión del equipo cliente al dominio | Pendiente |
+| [Lab 03](Fase-01-Administracion-Sistemas/Lab-03-Integracion-Cliente-Windows) | Integración de cliente Windows, diagnóstico RPC y autenticación Kerberos | Completado; evidencias pendientes de subir |
 
 ## Estado del proyecto
 
@@ -74,7 +74,7 @@ Actualmente en desarrollo.
 
 El controlador de dominio NOVADC-01 está configurado con Active Directory y DNS. Se han verificado las zonas DNS y los recursos compartidos SYSVOL y NETLOGON. Se han configurado cinco departamentos, diez usuarios y cinco grupos de seguridad.
 
-Quedan pendientes algunas comprobaciones de diagnóstico y la incorporación de los equipos cliente al dominio.
+NOVA-PC01 está integrado en el dominio. Se verificaron el inicio de sesión corporativo, los tickets Kerberos y la pertenencia al grupo de seguridad GG_IT. Se resolvieron las incidencias de unión y acceso; la causa raíz del error RPC inicial no se confirmó. Quedan pendientes las políticas GPO y la gestión de recursos compartidos y permisos para completar la primera fase.
 
 ## Sobre mí
 
