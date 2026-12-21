@@ -27,9 +27,15 @@ ipconfig /flushdns
 nslookup -type=SRV _ldap._tcp.dc._msdcs.novatech.test
 ```
 
+![Verificación de DNS y registros SRV desde NOVA-PC01](evidencias/01-dns-cliente.png)
+
 ## 2. Diagnóstico de una incidencia de unión al dominio (RPC 0x6BA)
 
-La unión inicial con Add-Computer falló con el mensaje «El servidor RPC no está disponible». La incidencia se analizó de forma progresiva:
+La unión inicial con Add-Computer falló con el mensaje «El servidor RPC no está disponible».
+
+![Error RPC durante el intento inicial de unión al dominio](evidencias/03-error-rpc.png)
+
+La incidencia se analizó de forma progresiva:
 
 | Comprobación | Resultado |
 |---|---|
@@ -53,6 +59,8 @@ nltest /dsgetdc:novatech.test /force
 Get-WinEvent -FilterHashtable @{LogName='System'; ProviderName='NETLOGON'} -MaxEvents 5 | Format-List TimeCreated,Id,Message
 ```
 
+![Prueba de conectividad TCP desde Windows 10 hacia NOVADC-01](evidencias/02-verificacion-puertos.png)
+
 La disponibilidad de puertos TCP no garantiza por sí sola el funcionamiento completo de RPC. No se confirmó la causa raíz del error inicial.
 
 ## 3. Unión correcta al dominio
@@ -64,6 +72,8 @@ Add-Computer -DomainName "novatech.test" -Server "NOVADC-01.novatech.test" -OUPa
 ```
 
 El comando devolvió HasSucceeded=True. Se reinició el cliente para completar la unión. El resultado demuestra que la operación pudo completarse, pero no permite atribuir el fallo anterior a una única causa.
+
+![Unión al dominio correcta: HasSucceeded=True](evidencias/04-union-exitosa.png)
 
 ## 4. Inicio de sesión y gestión de contraseñas
 
@@ -90,7 +100,12 @@ whoami /groups
 - Identidad: novatech\lgarcia.
 - Servidor de inicio de sesión: NOVADC-01.
 - Se observaron seis tickets Kerberos en caché, incluido un TGT para el dominio NOVATECH.TEST. El TGT visible utilizó cifrado AES-256 y una validez aproximada de diez horas.
+
+![Identidad, servidor de inicio de sesión y tickets Kerberos](evidencias/05-autenticacion-usuario-dominio.png)
+
 - El grupo de seguridad NOVATECH\GG_IT estaba presente y habilitado en el token de acceso.
+
+![Pertenencia al grupo global de seguridad GG_IT](evidencias/06-grupos-seguridad-usuario.png)
 
 Se verificó finalmente la pertenencia del cliente al dominio:
 
@@ -100,9 +115,11 @@ Get-CimInstance Win32_ComputerSystem | Select-Object Name,Domain,PartOfDomain
 
 Resultado: NOVA-PC01 | novatech.test | True.
 
+![Verificación de pertenencia al dominio después del reinicio: PartOfDomain=True](evidencias/07-verificacion-dominio.png)
+
 ## Evidencias
 
-Las capturas de las pruebas se organizarán en la carpeta [evidencias](evidencias).
+Las siete capturas se muestran en sus respectivos apartados y están disponibles en la carpeta [evidencias](evidencias).
 
 ## Resultados
 
