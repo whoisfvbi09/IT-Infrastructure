@@ -66,7 +66,7 @@ El objetivo es aplicar conocimientos de administración de sistemas, soporte té
 |---|---|---|
 | [Lab 01](Fase-01-Administracion-Sistemas/Lab-01-Infraestructura-Inicial) | Infraestructura inicial | Documentado |
 | [Lab 02](Fase-01-Administracion-Sistemas/Lab-02-Gestion-Active-Directory) | Gestión de unidades organizativas, usuarios y grupos | Documentado |
-| [Lab 03](Fase-01-Administracion-Sistemas/Lab-03-Integracion-Cliente-Windows) | Integración de cliente Windows, diagnóstico RPC y autenticación Kerberos | Completado; evidencias pendientes de subir |
+| [Lab 03](Fase-01-Administracion-Sistemas/Lab-03-Integracion-Cliente-Windows) | Integración de cliente Windows, diagnóstico RPC y autenticación Kerberos | Documentado |
 
 ## Estado del proyecto
 
