@@ -38,7 +38,7 @@ El objetivo es aplicar conocimientos de administración de sistemas, soporte té
 - [x] Creación del dominio corporativo.
 - [x] Verificación de la resolución DNS interna.
 - [x] Gestión de unidades organizativas, usuarios y grupos.
-- [ ] Configuración de políticas GPO.
+- [x] Configuración de políticas GPO.
 - [x] Unión de equipos al dominio.
 - [ ] Gestión de recursos compartidos y permisos.
 
@@ -67,6 +67,7 @@ El objetivo es aplicar conocimientos de administración de sistemas, soporte té
 | [Lab 01](Fase-01-Administracion-Sistemas/Lab-01-Infraestructura-Inicial) | Infraestructura inicial | Documentado |
 | [Lab 02](Fase-01-Administracion-Sistemas/Lab-02-Gestion-Active-Directory) | Gestión de unidades organizativas, usuarios y grupos | Documentado |
 | [Lab 03](Fase-01-Administracion-Sistemas/Lab-03-Integracion-Cliente-Windows) | Integración de cliente Windows, diagnóstico RPC y autenticación Kerberos | Documentado |
+| [Lab 04](Fase-01-Administracion-Sistemas/Lab-04-Politicas-GPO) | Políticas de grupo, fondo corporativo y restricciones por departamento | Documentado |
 
 ## Estado del proyecto
 
@@ -74,7 +75,7 @@ Actualmente en desarrollo.
 
 El controlador de dominio NOVADC-01 está configurado con Active Directory y DNS. Se han verificado las zonas DNS y los recursos compartidos SYSVOL y NETLOGON. Se han configurado cinco departamentos, diez usuarios y cinco grupos de seguridad.
 
-NOVA-PC01 está integrado en el dominio. Se verificaron el inicio de sesión corporativo, los tickets Kerberos y la pertenencia al grupo de seguridad GG_IT. Se resolvieron las incidencias de unión y acceso; la causa raíz del error RPC inicial no se confirmó. Quedan pendientes las políticas GPO y la gestión de recursos compartidos y permisos para completar la primera fase.
+NOVA-PC01 está integrado en el dominio. Se verificaron el inicio de sesión corporativo, los tickets Kerberos y la pertenencia al grupo de seguridad GG_IT. Se resolvieron las incidencias de unión y acceso; la causa raíz del error RPC inicial no se confirmó. Se han configurado y verificado políticas GPO para el fondo corporativo y la restricción del Panel de control en el departamento Comercial. Solo queda pendiente la gestión de recursos compartidos y permisos para completar la primera fase.
 
 ## Sobre mí
 
